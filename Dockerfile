@@ -29,5 +29,5 @@ ENV PATH="/app/.venv/bin:$PATH"
 # Reset the entrypoint, don't invoke `uv`
 ENTRYPOINT []
 
-# Run the application directly using the venv Python
-CMD ["python", "main.py"]
+# Run the application using uv run for stdio
+CMD ["uv", "run", "python", "main.py"]
